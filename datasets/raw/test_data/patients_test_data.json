@@ -1,0 +1,202 @@
+[
+  {
+    "PatientID": 1,
+    "FirstName": "John",
+    "LastName": "Smith",
+    "DateOfBirth": "1981-01-11",
+    "Gender": "Male",
+    "HeightCM": 171,
+    "WeightKG": 61,
+    "BloodType": "O+"
+  },
+  {
+    "PatientID": 2,
+    "FirstName": "Sarah",
+    "LastName": "Johnson",
+    "DateOfBirth": "1982-01-12",
+    "Gender": "Female",
+    "HeightCM": 172,
+    "WeightKG": 62,
+    "BloodType": "A+"
+  },
+  {
+    "PatientID": 3,
+    "FirstName": "Michael",
+    "LastName": "Brown",
+    "DateOfBirth": "1983-01-13",
+    "Gender": "Male",
+    "HeightCM": 173,
+    "WeightKG": 63,
+    "BloodType": "B+"
+  },
+  {
+    "PatientID": 4,
+    "FirstName": "Emily",
+    "LastName": "Davis",
+    "DateOfBirth": "1984-01-14",
+    "Gender": "Female",
+    "HeightCM": 174,
+    "WeightKG": 64,
+    "BloodType": "AB+"
+  },
+  {
+    "PatientID": 5,
+    "FirstName": "David",
+    "LastName": "Wilson",
+    "DateOfBirth": "1985-01-15",
+    "Gender": "Male",
+    "HeightCM": 175,
+    "WeightKG": 65,
+    "BloodType": "O-"
+  },
+  {
+    "PatientID": 6,
+    "FirstName": "Olivia",
+    "LastName": "Taylor",
+    "DateOfBirth": "1986-01-16",
+    "Gender": "Female",
+    "HeightCM": 176,
+    "WeightKG": 66,
+    "BloodType": "A-"
+  },
+  {
+    "PatientID": 7,
+    "FirstName": "James",
+    "LastName": "Anderson",
+    "DateOfBirth": "1987-01-17",
+    "Gender": "Male",
+    "HeightCM": 177,
+    "WeightKG": 67,
+    "BloodType": "B-"
+  },
+  {
+    "PatientID": 8,
+    "FirstName": "Sophia",
+    "LastName": "Thomas",
+    "DateOfBirth": "1988-01-18",
+    "Gender": "Female",
+    "HeightCM": 178,
+    "WeightKG": 68,
+    "BloodType": "AB-"
+  },
+  {
+    "PatientID": 9,
+    "FirstName": "Daniel",
+    "LastName": "Moore",
+    "DateOfBirth": "1989-01-10",
+    "Gender": "Male",
+    "HeightCM": 179,
+    "WeightKG": 69,
+    "BloodType": "O+"
+  },
+  {
+    "PatientID": 10,
+    "FirstName": "Emma",
+    "LastName": "Martin",
+    "DateOfBirth": "1980-01-11",
+    "Gender": "Female",
+    "HeightCM": 180,
+    "WeightKG": 70,
+    "BloodType": "A+"
+  },
+  {
+    "PatientID": 1,
+    "FirstName": "Dup",
+    "LastName": "ID",
+    "DateOfBirth": "1980-01-01",
+    "Gender": "Male",
+    "HeightCM": 180,
+    "WeightKG": 80,
+    "BloodType": "O+"
+  },
+  {
+    "PatientID": "",
+    "FirstName": "Missing",
+    "LastName": "ID",
+    "DateOfBirth": "1981-02-01",
+    "Gender": "Female",
+    "HeightCM": 165,
+    "WeightKG": 55,
+    "BloodType": "A+"
+  },
+  {
+    "PatientID": 13,
+    "FirstName": "Future",
+    "LastName": "DOB",
+    "DateOfBirth": "2035-01-01",
+    "Gender": "Male",
+    "HeightCM": 175,
+    "WeightKG": 70,
+    "BloodType": "B+"
+  },
+  {
+    "PatientID": 14,
+    "FirstName": "Bad",
+    "LastName": "Gender",
+    "DateOfBirth": "1990-05-05",
+    "Gender": "M",
+    "HeightCM": 180,
+    "WeightKG": 80,
+    "BloodType": "O-"
+  },
+  {
+    "PatientID": 15,
+    "FirstName": "Bad",
+    "LastName": "Blood",
+    "DateOfBirth": "1992-02-02",
+    "Gender": "Female",
+    "HeightCM": 160,
+    "WeightKG": 50,
+    "BloodType": "XYZ"
+  },
+  {
+    "PatientID": 16,
+    "FirstName": "Tiny",
+    "LastName": "Height",
+    "DateOfBirth": "1988-08-08",
+    "Gender": "Male",
+    "HeightCM": 10,
+    "WeightKG": 70,
+    "BloodType": "A-"
+  },
+  {
+    "PatientID": 17,
+    "FirstName": "Heavy",
+    "LastName": "Weight",
+    "DateOfBirth": "1977-07-07",
+    "Gender": "Female",
+    "HeightCM": 170,
+    "WeightKG": 900,
+    "BloodType": "AB+"
+  },
+  {
+    "PatientID": 18,
+    "FirstName": "",
+    "LastName": "NoFirst",
+    "DateOfBirth": "1985-06-06",
+    "Gender": "Male",
+    "HeightCM": 170,
+    "WeightKG": 70,
+    "BloodType": "B-"
+  },
+  {
+    "PatientID": 19,
+    "FirstName": "NoLast",
+    "LastName": "",
+    "DateOfBirth": "1985-06-06",
+    "Gender": "Female",
+    "HeightCM": 170,
+    "WeightKG": 70,
+    "BloodType": "AB-"
+  },
+  {
+    "PatientID": 20,
+    "FirstName": "Bad",
+    "LastName": "HeightType",
+    "DateOfBirth": "1984-04-04",
+    "Gender": "Male",
+    "HeightCM": "Tall",
+    "WeightKG": 75,
+    "BloodType": "O+"
+  }
+]
