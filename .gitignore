@@ -1,0 +1,49 @@
+# Bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and env files
+venv/
+.venv/
+.env
+env/
+ENV/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.vscode/
+
+# Logs and databases
+logs/
+*.log
+database/*.db
+database/*.sqlite
+*.sqlite3
+*.db-journal
+
+# Data folders (ignore raw/large datasets)
+datasets/raw/
+datasets/processed/
+datasets/rejected/
+
+# Python tooling / test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets / local config
+secrets.*
+credentials.*
+.env.*
